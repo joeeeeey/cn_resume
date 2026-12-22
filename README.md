@@ -12,3 +12,7 @@
 [![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=joeeeeey&repo=omni_filter&show_icons=true&theme=nightowl)](https://github.com/anuraghazra/github-readme-stats)
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joeeeeey)](https://github.com/anuraghazra/github-readme-stats)
+
+## 许可证
+
+本项目采用 [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE) 许可证。
